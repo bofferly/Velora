@@ -1,0 +1,138 @@
+<resources>
+    <string name="app_name">Velora</string>
+    <string name="tagline_luxury">Live Voice. Luminous Nights.</string>
+
+    <!-- Auth -->
+    <string name="auth_title">Welcome to Velora</string>
+    <string name="auth_subtitle">Step into luxury live voice rooms, curated hosts, and luminous virtual stages.</string>
+    <string name="auth_sign_in_google">Continue with Google</string>
+    <string name="auth_terms_notice">By continuing, you confirm you are 18+ and accept our Terms of Service &amp; Privacy Policy.</string>
+    <string name="auth_error_generic">Unable to sign in right now. Please try again.</string>
+    <string name="auth_provider_note">Email/Password sign-in is not enabled by this environment — enable it manually in Firebase Console (Authentication → Sign-in method) if needed.</string>
+    <string name="setup_title">Create Your Profile</string>
+    <string name="setup_subtitle">Personalize your Velora identity before stepping onto live voice stages.</string>
+    <string name="setup_age_confirm">I confirm that I am at least 18 years old.</string>
+    <string name="setup_terms_confirm">I accept Velora’s Terms of Service and Privacy Policy.</string>
+    <string name="setup_complete_cta">Save &amp; Enter Velora</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_featured_rooms">Featured Stages</string>
+    <string name="home_recommended_rooms">Recommended For You</string>
+    <string name="home_popular_hosts">Popular Hosts</string>
+    <string name="home_trending_users">Trending Creators</string>
+    <string name="home_daily_rewards">Daily Rewards</string>
+    <string name="home_daily_rewards_eyebrow">DAILY REWARDS</string>
+    <string name="home_daily_rewards_empty_title">Daily Check-In &amp; Missions</string>
+    <string name="home_daily_rewards_empty_subtitle">Open Rewards to view server-verified check-in bonuses and missions.</string>
+    <string name="home_daily_rewards_cta">View Rewards</string>
+    <string name="home_categories">Explore Categories</string>
+    <string name="home_hero_cta">Start a Room</string>
+    <string name="home_hero_title">Midnight Audio Gala</string>
+    <string name="home_hero_subtitle">Host 8 or 16 speaker stages with real-time seats, chat &amp; luxury gifts.</string>
+    <string name="home_see_all">See All</string>
+    <string name="home_coin_balance">Coins</string>
+    <string name="home_bonus_balance">Bonus</string>
+    <string name="home_live_now">Live Now</string>
+    <string name="home_hosts_online">Creators</string>
+    <string name="home_join_stage">Join</string>
+    <string name="home_chat_host">Chat</string>
+    <string name="home_empty_hosts">As creators join Velora, verified hosts and trending voices appear here automatically.</string>
+    <string name="cd_daily_rewards_banner">Daily rewards gift vault banner</string>
+    <string name="cd_add_coins">Open coin wallet</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Discover</string>
+    <string name="discover_search_hint">Search rooms, hosts, or users…</string>
+    <string name="discover_agencies">Recommended Agencies</string>
+    <string name="discover_new_users">New Voices</string>
+
+    <!-- Live -->
+    <string name="live_title">Live Stages</string>
+    <string name="live_create_room">Create Room</string>
+    <string name="live_empty_title">The Stage Is Quiet</string>
+    <string name="live_empty_subtitle">Be the first to open a live voice room and invite speakers onto the mic.</string>
+    <string name="live_request_mic">Request Mic</string>
+    <string name="live_leave_room">Exit Room</string>
+    <string name="live_close_room">Close Room</string>
+    <string name="live_chat_placeholder">Say something to the room…</string>
+    <string name="live_kit_notice">Audio transport ready · Configure LiveKit server URL &amp; token backend for multi-user WebRTC voice.</string>
+    <string name="live_mic_permission_needed">Microphone permission is required to speak on stage.</string>
+    <string name="live_mic_grant">Enable Mic</string>
+
+    <!-- Messages -->
+    <string name="messages_title">Messages</string>
+    <string name="messages_tab_chats">Chats</string>
+    <string name="messages_tab_requests">Requests</string>
+    <string name="messages_tab_alerts">Alerts</string>
+    <string name="messages_empty">No conversations yet. Find friends in Discover or inside a live room.</string>
+
+    <!-- Profile -->
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_wallet">Coin Wallet</string>
+    <string name="profile_gifts">Gift Store</string>
+    <string name="profile_vip">VIP Club</string>
+    <string name="profile_host_center">Host Center</string>
+    <string name="profile_agency_center">Agency Center</string>
+    <string name="profile_bd_center">BD Workspace</string>
+    <string name="profile_admin_console">Admin Console</string>
+    <string name="profile_leaderboards">Leaderboards</string>
+    <string name="profile_daily_tasks">Daily Missions</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_sign_out">Sign Out</string>
+
+    <!-- Economy & Security Notices -->
+    <string name="wallet_server_guard">Balances and purchases are verified strictly server-side via Google Play Billing and Cloud Functions.</string>
+    <string name="gift_server_guard">Gift sending requires the trusted transaction backend to atomically deduct coins.</string>
+    <string name="wallet_recharge">Recharge Coins</string>
+    <string name="wallet_restore_purchases">Restore Purchases</string>
+    <string name="profile_levels">Levels &amp; Achievements</string>
+    <string name="cd_wallet_banner">Velora luxury coin vault banner</string>
+    <string name="cd_vip_banner">Velora VIP royal crown banner</string>
+    <string name="cd_business_banner">Velora executive partner ecosystem banner</string>
+    <string name="business_backend_guard">Role assignments, approvals, and suspensions are validated server-side via Cloud Functions and enforced by Firestore rules.</string>
+    <string name="host_portal_title">Host Portal</string>
+    <string name="agency_portal_title">Agency Portal</string>
+    <string name="bd_portal_title">BD Workspace</string>
+    <string name="cd_admin_command_banner">Velora Super Admin command center banner</string>
+    <string name="admin_portal_title">Command Center</string>
+    <string name="admin_auth_title">Administrator Access</string>
+    <string name="admin_auth_subtitle">Authorized personnel only. All sessions and actions are audited server-side.</string>
+    <string name="admin_auth_provider_note">If using Email/Password admin sign-in, enable Email/Password (and optional TOTP/SMS MFA) in Firebase Console → Authentication. Public admin registration is disabled.</string>
+    <string name="admin_security_guard">Financial adjustments require compensating ledger entries, a reason, and Super Admin server verification. Transaction history is strictly immutable.</string>
+    <string name="admin_no_private_audio">Private room audio streams are never accessible to administrators.</string>
+    <string name="admin_backup_notice">Automated Firestore backups are not enabled in this environment — configure scheduled exports in Google Cloud Console before production launch.</string>
+
+    <!-- Common -->
+    <string name="action_retry">Retry</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_send">Send</string>
+    <string name="action_submit">Submit</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_report">Report</string>
+    <string name="action_block">Block</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_create">Create</string>
+    <string name="action_join">Join</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_unmute">Unmute</string>
+    <string name="cd_user_avatar">User profile avatar</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_room_cover">Live room cover image</string>
+    <string name="cd_gift_icon">Virtual gift icon</string>
+    <string name="cd_vip_badge">VIP badge</string>
+    <string name="cd_close_dialog">Close dialog</string>
+</resources>

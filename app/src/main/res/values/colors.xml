@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="velora_obsidian">#FF090612</color>
+    <color name="velora_midnight">#FF120D24</color>
+    <color name="velora_gold">#FFF3C978</color>
+    <color name="velora_rose">#FFFF7BB5</color>
+    <color name="velora_violet">#FF9D6BFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

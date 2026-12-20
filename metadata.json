@@ -1,0 +1,6 @@
+{
+  "name": "Velora",
+  "description": "Luxury social live voice rooms, virtual gifts, coin wallet, VIP privileges, and community platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
